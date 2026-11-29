@@ -1,0 +1,20 @@
+#EXTM3U
+# TV ECUADOR MAX - 9 canales seleccionados. Estas URLs son páginas oficiales, no streams directos M3U8.
+#EXTINF:-1 group-title="Ecuador",Ecuavisa
+https://www.ecuavisa.com/envivo
+#EXTINF:-1 group-title="Ecuador",Teleamazonas
+https://www.teleamazonas.com/
+#EXTINF:-1 group-title="Ecuador",TC Televisión
+https://www.tctelevision.com/
+#EXTINF:-1 group-title="Ecuador",RTS
+https://www.rts.com.ec/
+#EXTINF:-1 group-title="Ecuador",Gamavisión
+https://www.gamavision.com.ec/
+#EXTINF:-1 group-title="Ecuador",Ecuador TV
+https://www.ecuadortv.ec/
+#EXTINF:-1 group-title="Ecuador",TVC
+https://www.tvc.com.ec/
+#EXTINF:-1 group-title="Ecuador",Oromar Televisión
+https://oromartv.com/
+#EXTINF:-1 group-title="Ecuador",RTU Televisión
+https://canalrtu.tv/
