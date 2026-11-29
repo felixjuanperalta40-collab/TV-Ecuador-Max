@@ -1,6 +1,0 @@
-#EXTM3U
-# Plantilla de playlist: reemplaza las URLs de ejemplo con enlaces autorizados.
-#EXTINF:-1 group-title="TV",Ejemplo Canal (reemplazar URL)
-https://example.invalid/stream/channel.m3u8
-#EXTINF:-1 group-title="Películas",Ejemplo Película (reemplazar URL)
-https://example.invalid/movies/movie.m3u8
