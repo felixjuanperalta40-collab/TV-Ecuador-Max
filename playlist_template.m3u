@@ -1,0 +1,29 @@
+#EXTM3U
+# TV ECUADOR MAX - Canales precargados; no es necesario subir/importar este archivo.
+# URLs de origen público recopiladas; no verificadas en tiempo real.
+#EXTINF:-1 group-title="Ecuador",RTS Ecuador
+https://d2qsan2ut81n2k.cloudfront.net/live/72a3661e-1019-45f8-af10-af59f6ef6222/ts:abr.m3u8
+#EXTINF:-1 group-title="Ecuador",RTU Ecuador
+https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid=
+#EXTINF:-1 group-title="Ecuador",RTV Riobamba
+https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8
+#EXTINF:-1 group-title="Ecuador",Sono Onda TV
+https://live.obslivestream.com/sonoondatv/index.m3u8
+#EXTINF:-1 group-title="Ecuador",TVC Ecuador
+https://d2qsan2ut81n2k.cloudfront.net/live/19e86940-42cc-485e-80f4-89ae27c69f1b/ts:abr.m3u8
+#EXTINF:-1 group-title="Ecuador",TV Cisne
+https://video2.lhdserver.es/tvcisne/live.m3u8
+#EXTINF:-1 group-title="Ecuador",TV Color Canal 36
+https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
+#EXTINF:-1 group-title="Ecuador",Telemar
+https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
+#EXTINF:-1 group-title="Ecuador",Telerama
+https://play.once.net.ec/telerama/live.tv/538.m3u8
+#EXTINF:-1 group-title="Ecuador",Ecotel TV
+https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
+#EXTINF:-1 group-title="Ecuador",Gaviota TV
+https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
+#EXTINF:-1 group-title="Ecuador",Teleamazonas Quito
+https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/fd4ab346-b4e3-4628-abf0-b5a1bc192428.m3u8
+#EXTINF:-1 group-title="Ecuador",Ecuador TV - stream comunitario
+http://45.224.97.181:9999/EcuadorTV/index.m3u8
