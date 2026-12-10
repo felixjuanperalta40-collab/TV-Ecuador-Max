@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080b12">
+<title>SUPER SUPER TV</title>
+<style>
+:root{--bg:#080b12;--panel:#111827;--panel2:#182235;--line:#263449;--txt:#f4f7fb;--muted:#9ba9bd;--accent:#ff334f;--blue:#4aa3ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#18253b 0,#080b12 55%);color:var(--txt);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#080b12eF;backdrop-filter:blur(16px);border-bottom:1px solid #253247;padding:14px clamp(14px,3vw,34px);display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.4px;font-size:clamp(18px,2.4vw,25px)}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#ff334f,#ff8a3d);display:grid;place-items:center;box-shadow:0 8px 28px #ff334f44}.logo svg{width:20px;fill:white}
+.head-right{display:flex;align-items:center;gap:10px}.pill{border:1px solid #33445d;border-radius:999px;padding:7px 12px;color:#c5d0df;font-size:12px}
+main{max-width:1500px;margin:auto;padding:22px clamp(14px,3vw,34px) 60px}
+.hero{display:grid;grid-template-columns:1.4fr .6fr;gap:18px;margin:10px 0 22px}.hero-main{border:1px solid #293a52;border-radius:22px;padding:clamp(20px,4vw,36px);background:linear-gradient(115deg,#192a43,#101827 65%,#251725);min-height:170px;position:relative;overflow:hidden}.hero-main:after{content:"▶";position:absolute;right:7%;top:10%;font-size:clamp(100px,16vw,190px);color:#ffffff0b;font-weight:900}.eyebrow{color:#ff8494;font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.hero h1{font-size:clamp(28px,4.2vw,48px);line-height:1.03;margin:10px 0}.hero p{color:#b7c3d3;max-width:650px;margin:0}.hero-side{border:1px solid #293a52;border-radius:22px;padding:22px;background:linear-gradient(140deg,#1c2437,#111827);display:flex;flex-direction:column;justify-content:center}.hero-side strong{font-size:32px}.hero-side span{color:var(--muted);font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:20px 0}.tabs{display:flex;gap:8px;flex-wrap:wrap}.tab,.smallbtn{border:1px solid #34445a;background:#121b2a;color:#dce6f4;padding:10px 15px;border-radius:12px;cursor:pointer;font-weight:700}.tab.active{background:var(--accent);border-color:var(--accent);color:white}.search{margin-left:auto;min-width:min(260px,100%);flex:1;max-width:360px;background:#101827;border:1px solid #33445a;border-radius:12px;padding:11px 14px;color:white;outline:none}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:28px 0 13px}.section-head h2{font-size:20px;margin:0}.section-head span{color:var(--muted);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:13px}
+.channel{background:linear-gradient(150deg,#172235,#0f1725);border:1px solid #26364c;border-radius:17px;overflow:hidden;cursor:pointer;transition:.18s;min-width:0}.channel:hover{transform:translateY(-3px);border-color:#607999;box-shadow:0 12px 26px #0005}.art{height:105px;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 25% 20%,#334b6c,#121a2a 70%)}.art .symbol{font-size:35px;font-weight:900;text-shadow:0 5px 20px #0008}.art .tag{position:absolute;left:9px;top:9px;background:#111c2dcc;border:1px solid #53647a88;border-radius:7px;padding:3px 7px;font-size:9px;font-weight:800;letter-spacing:.5px}.art .live{position:absolute;right:9px;top:9px;color:#ff7585;font-size:9px;font-weight:900}.meta{padding:11px}.meta b{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+.player-wrap{display:none;position:fixed;inset:0;background:#05070bf5;z-index:20;padding:clamp(8px,2vw,24px);overflow:auto}.player-wrap.show{display:flex;align-items:flex-start;justify-content:center}.player{width:min(1150px,100%);background:#0c1320;border:1px solid #33445a;border-radius:20px;overflow:hidden;box-shadow:0 24px 80px #000b}.player-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border-bottom:1px solid #29384c}.player-head strong{font-size:15px}.close{background:#263449;color:white;border:0;border-radius:10px;padding:9px 13px;font-weight:800;cursor:pointer}.screen{aspect-ratio:16/9;width:100%;background:#000;display:block;position:relative;overflow:hidden;isolation:isolate}.screen iframe{position:absolute;left:0;top:0;width:100%;height:100%;border:0;background:#000;transform:none}.screen iframe.crop-provider{top:-250px;height:calc(100% + 250px)}.screen video{width:100%;height:100%;border:0;background:#000;object-fit:cover;object-position:center center}.screen .placeholder{color:#aab8c9;text-align:center;padding:30px}.screen .placeholder{color:#aab8c9;text-align:center;padding:30px}.sourcebar{padding:12px 15px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}.sourcebar button{border:1px solid #3b4b62;background:#172337;color:#eaf1fb;padding:8px 11px;border-radius:9px;cursor:pointer;font-weight:700;font-size:12px}.sourcebar button.primary{background:var(--accent);border-color:var(--accent)}.sourcebar button{white-space:nowrap}.sourcebar button.secondary{background:#263449}.note{padding:0 16px 16px;color:#95a5ba;font-size:12px}
+footer{color:#7f8da1;text-align:center;padding:30px 10px 10px;font-size:11px}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.hero-side{min-height:90px;flex-direction:row;align-items:center;justify-content:space-between}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.art{height:92px}.search{max-width:none;order:2;flex-basis:100%}.player-wrap{padding:0;align-items:flex-start;justify-content:flex-start}.player{width:100%;max-width:100%;border-radius:0;min-height:0;height:auto;display:flex;flex-direction:column;justify-content:flex-start}.player-head{flex:0 0 auto}.screen{width:100%;aspect-ratio:16/9;flex:0 0 auto}.sourcebar{padding:12px;gap:8px}.note{padding:0 12px 16px}}
+@media(min-width:1100px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>SUPER SUPER TV</div><div class="head-right"><span class="pill">EN VIVO · CINE</span><span class="pill">ECUADOR</span></div></header>
+<main>
+<section class="hero"><div class="hero-main"><div class="eyebrow">Tu televisión en un solo lugar</div><h1>Canales para elegir.<br>Reproducción integrada.</h1><p>Selecciona un canal desde la pantalla principal. No necesitas agregar enlaces ni crear una cuenta en esta aplicación.</p></div><div class="hero-side"><div><strong id="count">27</strong><br><span>canales precargados en el catálogo</span></div><div><span>Optimizado para móvil, PC y TV</span></div></div></section>
+<div class="toolbar"><div class="tabs"><button class="tab active" data-filter="all">Todos</button><button class="tab" data-filter="ecuador">Ecuador</button><button class="tab" data-filter="cine">Películas</button><button class="tab" data-filter="favoritos">★ Favoritos</button></div><input id="search" class="search" placeholder="Buscar canal..." autocomplete="off"></div>
+<div class="section-head"><h2 id="sectionTitle">Todos los canales</h2><span id="shown">27 disponibles en el catálogo</span></div>
+<div id="grid" class="grid"></div>
+<footer>SUPER SUPER TV · Catálogo precargado. Elige entre varias fuentes precargadas por canal. La disponibilidad depende del proveedor y sus permisos de reproducción.</footer>
+</main>
+<div id="playerWrap" class="player-wrap" aria-hidden="true"><div class="player"><div class="player-head"><strong id="playerTitle">Reproductor</strong><button class="close" id="close">✕ Cerrar</button></div><div id="screen" class="screen"><div class="placeholder">Selecciona una fuente disponible.</div></div><div class="sourcebar" id="sourcebar"></div><div class="note" id="playerNote"></div></div></div>
+<script>
+const channels = [
+{id:'ecuavisa',name:'Ecuavisa',group:'ecuador',category:'General',mark:'EC',color:'#db293b',kind:'youtube',channel:'UCRUV3nUNSc-xpBrTwQOCQQg',note:'Canal de YouTube. El reproductor mostrará el directo si está activo y permite inserción.'},
+{id:'tc',name:'TC Televisión',group:'ecuador',category:'General',mark:'TC',color:'#e52d38',kind:'youtube',channel:'UCMDsWeFwRQ5BRzNLFzpc-ew',note:'Canal de YouTube. El directo puede variar según programación y permisos.'},
+{id:'rts',name:'RTS',group:'ecuador',category:'Noticias',mark:'RTS',color:'#f0a51b',kind:'youtube',channel:'UCbJlOuKPXNgdSk4CjEgqvjA',note:'Canal de YouTube. El directo puede no estar activo permanentemente.'},
+{id:'gama',name:'Gamavisión',group:'ecuador',category:'General',mark:'GAMA',color:'#247ac7',kind:'youtube',channel:'UCSH_yLLSMUW3_Ih_RCpxVvA',note:'Canal de YouTube. La señal depende de una emisión disponible.'},
+{id:'teleamazonas',name:'Teleamazonas',group:'ecuador',category:'General',mark:'TA',color:'#f04438',kind:'youtube',channel:'UCCwRtme3lumNRQXMO2EvCvw',note:'Canal de YouTube. Algunas transmisiones pueden requerir acceso o bloquear inserción.'},
+{id:'oromar',name:'Oromar TV',group:'ecuador',category:'General',mark:'ORO',color:'#1e9d8d',kind:'youtube',channel:'UCzFe9cWL6OUi141xZj1pzkA',note:'Canal de YouTube. No garantiza una señal continua 24/7.'},
+{id:'ecuadortv',name:'Ecuador TV',group:'ecuador',category:'Público',mark:'ECTV',color:'#2c7c59',kind:'youtube',channel:'UCfXVS_zw_XmAx8iIiia1IkA',note:'Canal de YouTube. El directo depende de la programación oficial.'},
+{id:'filmrise',name:'FilmRise Movies',group:'cine',category:'Películas',mark:'FR',color:'#c32d45',kind:'youtube',channel:'UC8IHAQMuiJdY6ALuhG7iU8Q',note:'Canal oficial FilmRise Movies. Ofrece películas completas; el canal de YouTube no equivale necesariamente a una señal lineal 24/7.'},
+{id:'pluto',name:'Pluto TV Cine',group:'cine',category:'FAST',mark:'PLUTO',color:'#6a54db',kind:'site',url:'https://pluto.tv/ec/live-tv',note:'Servicio FAST oficial disponible en Ecuador. El proveedor controla el catálogo y la reproducción embebida puede estar bloqueada.'},
+{id:'plex',name:'Plex TV Gratis',group:'cine',category:'FAST',mark:'PLEX',color:'#d8a326',kind:'site',url:'https://watch.plex.tv/live-tv',note:'Servicio FAST oficial. La disponibilidad de canales varía por país y algunos contenidos pueden requerir iniciar sesión.'},
+{id:'canela',name:'Canela.TV Cine',group:'cine',category:'FAST',mark:'CANELA',color:'#e37b2c',kind:'site',url:'https://www.canela.tv/',note:'Servicio oficial de películas y canales FAST en español; la disponibilidad de cada canal puede variar.'},
+{id:'filmriseaction',name:'FilmRise Acción',group:'cine',category:'Acción',mark:'ACTION',color:'#b92f36',kind:'youtube',channel:'UC8IHAQMuiJdY6ALuhG7iU8Q',note:'Catálogo FilmRise. El canal abre su contenido oficial; no se garantiza un directo lineal 24/7.'},
+{id:'filmrisemystery',name:'FilmRise Misterio',group:'cine',category:'Misterio',mark:'MYSTERY',color:'#6554a4',kind:'youtube',channel:'UC8IHAQMuiJdY6ALuhG7iU8Q',note:'Contenido oficial FilmRise. El catálogo puede variar y no es una señal 24/7 independiente.'},
+{id:'filmrisewestern',name:'FilmRise Western',group:'cine',category:'Western',mark:'WEST',color:'#9b6336',kind:'site',url:'https://www.filmrise.com/',note:'Catálogo oficial FilmRise. Consulta la disponibilidad de su canal FAST en tu región.'},
+{id:'filmrisetruecrime',name:'FilmRise True Crime',group:'cine',category:'Crimen',mark:'CRIME',color:'#5b6476',kind:'site',url:'https://www.filmrise.com/',note:'Catálogo oficial FilmRise; disponibilidad regional y lineal no garantizada.'},
+{id:'filmrisetv',name:'FilmRise Series',group:'cine',category:'Series',mark:'SERIES',color:'#2d7d9d',kind:'site',url:'https://www.filmrise.com/',note:'Catálogo oficial FilmRise; no es una señal independiente confirmada 24/7.'},
+{id:'midnightpulp',name:'Midnight Pulp',group:'cine',category:'Culto',mark:'PULP',color:'#a22f77',kind:'site',url:'https://www.midnightpulp.com/',note:'Servicio oficial de cine de culto; la reproducción puede requerir compatibilidad o registro.'},
+{id:'tubi',name:'Tubi Cine',group:'cine',category:'FAST',mark:'TUBI',color:'#e5a329',kind:'site',url:'https://tubitv.com/',note:'Servicio oficial de streaming gratuito; disponibilidad regional y reproducción embebida dependen del proveedor.'},
+{id:'runtime',name:'Runtime',group:'cine',category:'FAST',mark:'RUN',color:'#348a78',kind:'site',url:'https://runtime.tv/',note:'Servicio FAST; el catálogo y la disponibilidad en Ecuador deben comprobarse en el proveedor.'},
+{id:'cineverse',name:'Cineverse',group:'cine',category:'Películas',mark:'CINE',color:'#4775bc',kind:'site',url:'https://www.cineverse.com/',note:'Distribuidor y plataforma oficial. No se confirma una señal lineal insertable en Ecuador.'},
+{id:'maverick',name:'Maverick Black Cinema',group:'cine',category:'Drama',mark:'MAV',color:'#7553a2',kind:'site',url:'https://www.maverickentertainment.cc/',note:'Catálogo oficial; acceso y reproducción pueden variar por territorio.'},
+{id:'filmtheater',name:'The Film Detective',group:'cine',category:'Clásicos',mark:'TFD',color:'#9a7a43',kind:'site',url:'https://www.thefilmdetective.com/',note:'Cine clásico de distribuidor; no se confirma un canal lineal disponible en Ecuador.'},
+{id:'fawesome',name:'Fawesome Movies',group:'cine',category:'Películas',mark:'FAW',color:'#327b91',kind:'site',url:'https://fawesome.tv/',note:'Plataforma de streaming gratuita con anuncios; disponibilidad y reproducción embebida pueden variar.'},
+{id:'moviecentral',name:'Movie Central',group:'cine',category:'Películas',mark:'MOVIE',color:'#8d3f55',kind:'site',url:'https://www.youtube.com/@MovieCentral',note:'Canal de películas en YouTube. No se garantiza una transmisión continua 24/7.'},
+{id:'freeclassic',name:'Classic Movies',group:'cine',category:'Clásicos',mark:'CLASSIC',color:'#786a55',kind:'site',url:'https://archive.org/details/feature_films',note:'Archivo de películas; la licencia y disponibilidad se revisan por título. No es una señal FAST 24/7.'},
+{id:'publicdomain',name:'Cine Dominio Público',group:'cine',category:'Clásicos',mark:'PD',color:'#577e6b',kind:'site',url:'https://archive.org/details/movies',note:'Colección de archivo; verificar licencia de cada obra. No es un canal en vivo 24/7.'},
+{id:'plexaction',name:'Plex Acción',group:'cine',category:'Acción',mark:'P-A',color:'#a65b36',kind:'site',url:'https://watch.plex.tv/live-tv',note:'Acceso al servicio FAST de Plex; los canales concretos dependen de la región.'}
+];
+const channelSources = {"ecuavisa": [{"label": "Alternativa en vivo 1", "url": "https://www.tvenvivoecuador.com/canales-en-vivo/ecuavisa-en-vivo", "type": "web"}, {"label": "Sitio oficial Ecuavisa", "url": "https://www.ecuavisa.com/envivo", "type": "official"}], "tc": [{"label": "Alternativa en vivo 1", "url": "https://www.tvenvivoecuador.com/canales-en-vivo/tc-television-en-vivo", "type": "web"}, {"label": "Sitio oficial TC", "url": "https://tctelevision.com/envivo/", "type": "official"}], "rts": [{"label": "Alternativa en vivo 1", "url": "https://www.tvenvivoecuador.com/canales-en-vivo/rts-en-vivo", "type": "web"}, {"label": "Sitio oficial RTS", "url": "https://www.rts.com.ec/envivo/", "type": "official"}], "gama": [{"label": "Sitio oficial Gamavisión", "url": "https://www.gamavision.com.ec/", "type": "official"}, {"label": "Alternativa catálogo", "url": "https://tv-porinternet.tv/canal/gamavision-en-vivo", "type": "directory"}], "teleamazonas": [{"label": "Alternativa en vivo 1", "url": "https://www.tvenvivoecuador.com/canales-en-vivo/teleamazonas", "type": "web"}, {"label": "Sitio oficial Teleamazonas", "url": "https://www.teleamazonas.com/", "type": "official"}], "oromar": [{"label": "Alternativa en vivo 1", "url": "https://www.tvenvivoecuador.com/canales-en-vivo/oromar-en-vivo", "type": "web"}, {"label": "Sitio oficial Oromar", "url": "https://oromartv.com/tv-en-vivo", "type": "official"}], "ecuadortv": [{"label": "Alternativa en vivo 1", "url": "https://www.tvenvivoecuador.com/canales-en-vivo/ecuador-tv-en-vivo", "type": "web"}, {"label": "Sitio oficial Ecuador TV", "url": "https://www.ecuadortv.ec/", "type": "official"}]};
+let activeFilter='all', selected=null, favorites=JSON.parse(localStorage.getItem('sstv_favs')||'[]');
+const grid=document.getElementById('grid'), search=document.getElementById('search');
+function card(c){return `<article class="channel" data-id="${c.id}" tabindex="0" role="button" aria-label="Ver ${c.name}"><div class="art" style="background:radial-gradient(circle at 20% 15%,${c.color}99,#101827 72%)"><span class="tag">${c.group==='ecuador'?'ECUADOR':'CINE'}</span><span class="live">● ${c.group==='ecuador'?'TV':'FAST / CINE'}</span><div class="symbol">${c.mark}</div></div><div class="meta"><b>${c.name}</b><small>${c.category} · ${favorites.includes(c.id)?'★ Favorito':'Seleccionar'}</small></div></article>`}
+function render(){let q=search.value.toLowerCase().trim();let arr=channels.filter(c=>(activeFilter==='all'||(activeFilter==='favoritos'?favorites.includes(c.id):c.group===activeFilter))&&(!q||c.name.toLowerCase().includes(q)||c.category.toLowerCase().includes(q)));grid.innerHTML=arr.map(card).join('');document.getElementById('shown').textContent=`${arr.length} canales en el catálogo`;document.getElementById('sectionTitle').textContent=({all:'Todos los canales',ecuador:'Canales de Ecuador',cine:'Canales de películas',favoritos:'Tus favoritos'})[activeFilter];document.getElementById('count').textContent=channels.length;grid.querySelectorAll('.channel').forEach(el=>{el.addEventListener('click',()=>openChannel(el.dataset.id));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openChannel(el.dataset.id)}})})}
+function youtubeEmbed(id){return `https://www.youtube.com/embed/live_stream?channel=${encodeURIComponent(id)}&autoplay=1&playsinline=1&rel=0`}
+function getSources(ch){
+  if(channelSources[ch.id]) return channelSources[ch.id];
+  if(ch.kind==='youtube') { if(ch.group==='cine') { const uploads='UU'+ch.channel.slice(2); return [{label:'Primera película disponible',url:`https://www.youtube.com/embed/videoseries?list=${uploads}&autoplay=1&playsinline=1&rel=0`,type:'youtube-playlist'}]; } return [{label:'Canal de video',url:`https://www.youtube.com/channel/${ch.channel}`,type:'web'}]; }
+  if(ch.url) return [{label:'Servicio / catálogo',url:ch.url,type:'web'}];
+  return [];
+}
+function loadSource(src){
+  const screen=document.getElementById('screen');
+  screen.innerHTML='';
+  const frame=document.createElement('iframe');
+  frame.src=src.url;
+  if(src.url.includes('tvenvivoecuador.com/canales-en-vivo/')) frame.classList.add('crop-provider');
+  frame.title=selected.name+' — '+src.label;
+  frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen; clipboard-write';
+  frame.allowFullscreen=true;
+  frame.referrerPolicy='strict-origin-when-cross-origin';
+  frame.setAttribute('credentialless','false');
+  frame.loading='eager';
+  screen.appendChild(frame);
+  document.getElementById('playerNote').textContent =
+    `${selected.note} Fuente seleccionada: ${src.label}. El reproductor centra automáticamente la señal. En canales de películas de YouTube se intenta iniciar el video más reciente disponible del canal; los servicios externos pueden exigir sus propios permisos o bloquear la reproducción integrada.`;
+  document.querySelectorAll('#sourcebar button[data-source]').forEach(b=>b.classList.toggle('primary',b.dataset.source===src.label));
+}
+function openChannel(id){
+  selected=channels.find(c=>c.id===id);if(!selected)return;
+  document.getElementById('playerTitle').textContent=selected.name;
+  const bar=document.getElementById('sourcebar');
+  bar.innerHTML='';
+  const sources=getSources(selected);
+  if(!sources.length){
+    document.getElementById('screen').innerHTML='<div class="placeholder">No hay una fuente configurada para este canal.</div>';
+  } else {
+    sources.forEach((src,i)=>{
+      const b=document.createElement('button');
+      b.textContent=src.label;
+      b.dataset.source=src.label;
+      b.onclick=()=>loadSource(src);
+      bar.appendChild(b);
+    });
+    const retry=document.createElement('button');
+    retry.textContent='↻ Recargar señal';
+    retry.onclick=()=>{const active=bar.querySelector('button.primary')||bar.querySelector('button[data-source]');if(active){const s=sources.find(x=>x.label===active.dataset.source)||sources[0];loadSource(s)}};
+    bar.appendChild(retry);
+    loadSource(sources[0]);
+  }
+  document.getElementById('screen').style.setProperty('--frame-zoom','1');
+  const fav=document.createElement('button');
+  fav.textContent='★ '+(favorites.includes(id)?'Quitar favorito':'Añadir favorito');
+  fav.onclick=()=>toggleFav(id);
+  bar.appendChild(fav);
+  document.getElementById('playerWrap').classList.add('show');
+  document.getElementById('playerWrap').setAttribute('aria-hidden','false');
+}
+function toggleFav(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];localStorage.setItem('sstv_favs',JSON.stringify(favorites));render();if(selected)openChannel(selected.id)}
+document.getElementById('close').onclick=()=>{document.getElementById('playerWrap').classList.remove('show');document.getElementById('playerWrap').setAttribute('aria-hidden','true');document.getElementById('screen').innerHTML='';selected=null};
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');activeFilter=b.dataset.filter;render()}));search.addEventListener('input',render);document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('close').click()});render();
+</script>
+</body></html>
